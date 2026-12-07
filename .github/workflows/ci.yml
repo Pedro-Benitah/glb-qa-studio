@@ -65,10 +65,17 @@ jobs:
           key: blender-${{ env.BLENDER_VERSION }}-linux-x64-${{ env.BLENDER_SHA256 }}
       - name: Download Blender and verify its SHA-256
         if: steps.cache.outputs.cache-hit != 'true'
+        # download.blender.org may answer 403 to datacenter IPs; the official mirrors serve the same file,
+        # and the checksum published by blender.org is verified whichever source answers.
         run: |
           f="blender-${BLENDER_VERSION}-linux-x64.tar.xz"
-          curl -fsSL --retry 3 -o "$f" "https://download.blender.org/release/Blender${BLENDER_SERIES}/$f"
-          echo "${BLENDER_SHA256}  $f" | sha256sum --check
+          for base in             "https://download.blender.org/release"             "https://mirrors.ocf.berkeley.edu/blender/release"             "https://ftp.halifax.rwth-aachen.de/blender/release"             "https://mirror.clarkson.edu/blender/release"; do
+            if curl -fsSL --retry 2 -o "$f" "$base/Blender${BLENDER_SERIES}/$f" && echo "${BLENDER_SHA256}  $f" | sha256sum --check --status; then
+              echo "downloaded and verified from $base"; break
+            fi
+            echo "::warning::$base failed or checksum mismatch"; rm -f "$f"
+          done
+          test -f "$f"
           mkdir -p ~/blender && tar -xf "$f" -C ~/blender --strip-components=1 && rm "$f"
       - name: Libraries Blender needs on a headless runner
         run: sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libgl1 libegl1
