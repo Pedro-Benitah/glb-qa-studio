@@ -46,7 +46,7 @@ jobs:
         run: npm test
 
   blender:
-    name: Blender ${{ env.BLENDER_VERSION }} integration
+    name: Blender integration (CPU)
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
