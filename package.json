@@ -1,0 +1,57 @@
+{
+  "name": "glb-qa-studio",
+  "version": "0.1.0",
+  "description": "Headless Blender + Node tools to audit GLB geometry, render studio shots in Cycles, catch broken renders and build contact sheets, in one command or in CI.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Pedro Benitah",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pedro-Benitah/glb-qa-studio.git"
+  },
+  "bugs": "https://github.com/Pedro-Benitah/glb-qa-studio/issues",
+  "keywords": [
+    "gltf",
+    "glb",
+    "blender",
+    "cycles",
+    "3d",
+    "qa",
+    "visual-testing",
+    "render",
+    "mesh-validation",
+    "ci"
+  ],
+  "bin": {
+    "glbqa": "bin/glbqa.mjs"
+  },
+  "exports": {
+    "./check-render": "./lib/check-render.mjs",
+    "./png": "./lib/png.mjs",
+    "./blender": "./lib/blender.mjs",
+    "./contact-sheet": "./lib/contact-sheet.mjs",
+    "./pipeline": "./lib/pipeline.mjs"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "blender"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "lint": "eslint . && ruff check blender",
+    "check": "npm run lint && npm test",
+    "fixtures": "node bin/glbqa.mjs doctor && blender -b --factory-startup --python-exit-code 1 -P blender/make_fixtures.py -- --output test/fixtures"
+  },
+  "dependencies": {
+    "puppeteer-core": "^26.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0"
+  }
+}
