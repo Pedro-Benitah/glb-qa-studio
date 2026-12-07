@@ -1,0 +1,22 @@
+name: Bug report
+description: A wrong audit finding, a broken render or a CLI error
+labels: [bug]
+body:
+  - type: textarea
+    id: repro
+    attributes:
+      label: Command and file
+      description: The exact command, and a GLB that reproduces it (or a description if you can't share it).
+    validations: { required: true }
+  - type: textarea
+    id: output
+    attributes:
+      label: Output, and what you expected instead
+      render: text
+    validations: { required: true }
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Output of `npx glbqa doctor` and your OS.
+    validations: { required: true }

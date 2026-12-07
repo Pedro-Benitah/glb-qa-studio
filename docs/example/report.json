@@ -1,0 +1,2446 @@
+{
+  "tool": "glb-qa-studio",
+  "blender": "5.2.5",
+  "date": "2026-12-07T02:44:22.561Z",
+  "views": [
+    30,
+    -35
+  ],
+  "summary": {
+    "models": 4,
+    "renderFailures": 0,
+    "auditWarnings": 2
+  },
+  "sheet": "_sheet.png",
+  "models": [
+    {
+      "name": "egg-robo",
+      "file": "egg-robo.glb",
+      "seconds": 48.5,
+      "audit": {
+        "file": "egg-robo.glb",
+        "meshes": [
+          {
+            "name": "Tronco",
+            "triangles": 48,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.000564,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Lata #d8452f"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno",
+            "triangles": 48,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.000631,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #921f00"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Cabeça",
+            "triangles": 48,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.000219,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Cromo #d3d9df"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.001",
+            "triangles": 48,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.000255,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #81909d"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Olhos",
+            "triangles": 64,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 6e-06,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Olho do robô #ffe14d"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Antena",
+            "triangles": 52,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 3e-06,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Cromo #d3d9df"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.002",
+            "triangles": 52,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -5e-06,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #81909d"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Pernas",
+            "triangles": 96,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.000102,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Cromo #d3d9df"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.003",
+            "triangles": 96,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.000131,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #81909d"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Braços",
+            "triangles": 96,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 6.2e-05,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Lata #d8452f"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.004",
+            "triangles": 96,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -8.5e-05,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #921f00"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Painel",
+            "triangles": 48,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 1.2e-05,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Painel do robô #3fb8af"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.005",
+            "triangles": 48,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -2.1e-05,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #127d76"
+            ],
+            "warnings": []
+          }
+        ],
+        "materials": [],
+        "floating": [],
+        "totals": {
+          "meshes": 13,
+          "triangles": 840,
+          "openMeshes": 0,
+          "meshesWithWarnings": 0,
+          "outlineHulls": 6,
+          "materialsWithWarnings": 0,
+          "floating": 0
+        },
+        "status": "OK"
+      },
+      "renders": [
+        {
+          "file": "egg-robo az30.png",
+          "width": 800,
+          "height": 1000,
+          "mean": 0.709,
+          "stdDev": 0.082,
+          "black": 0,
+          "blown": 0,
+          "object": 0.208,
+          "transparent": 0,
+          "box": [
+            145,
+            107,
+            607,
+            999
+          ],
+          "edges": [
+            "bottom"
+          ],
+          "status": "OK",
+          "fails": [],
+          "warnings": []
+        },
+        {
+          "file": "egg-robo az-35.png",
+          "width": 800,
+          "height": 1000,
+          "mean": 0.713,
+          "stdDev": 0.083,
+          "black": 0,
+          "blown": 0.0021,
+          "object": 0.1782,
+          "transparent": 0,
+          "box": [
+            199,
+            108,
+            572,
+            897
+          ],
+          "edges": [],
+          "status": "OK",
+          "fails": [],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "name": "nave-foguete-atompunk",
+      "file": "nave-foguete-atompunk.glb",
+      "seconds": 48.3,
+      "audit": {
+        "file": "nave-foguete-atompunk.glb",
+        "meshes": [
+          {
+            "name": "Casco",
+            "triangles": 144,
+            "nonManifoldEdges": 24,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": false,
+            "volume": null,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Casco do foguete #f2e6c9"
+            ],
+            "warnings": [
+              "open mesh (24 non-manifold edges)"
+            ]
+          },
+          {
+            "name": "Contorno",
+            "triangles": 144,
+            "nonManifoldEdges": 24,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": false,
+            "volume": null,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #bba356"
+            ],
+            "warnings": [
+              "open mesh (24 non-manifold edges)"
+            ]
+          },
+          {
+            "name": "Ogiva",
+            "triangles": 120,
+            "nonManifoldEdges": 24,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": false,
+            "volume": null,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Ogiva #d8452f"
+            ],
+            "warnings": [
+              "open mesh (24 non-manifold edges)"
+            ]
+          },
+          {
+            "name": "Contorno.001",
+            "triangles": 120,
+            "nonManifoldEdges": 24,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": false,
+            "volume": null,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #921f00"
+            ],
+            "warnings": [
+              "open mesh (24 non-manifold edges)"
+            ]
+          },
+          {
+            "name": "Bocal",
+            "triangles": 80,
+            "nonManifoldEdges": 20,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": false,
+            "volume": null,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Bocal #2e3440"
+            ],
+            "warnings": [
+              "open mesh (20 non-manifold edges)"
+            ]
+          },
+          {
+            "name": "Contorno.002",
+            "triangles": 80,
+            "nonManifoldEdges": 20,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": false,
+            "volume": null,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #191e29"
+            ],
+            "warnings": [
+              "open mesh (20 non-manifold edges)"
+            ]
+          },
+          {
+            "name": "Faixa",
+            "triangles": 192,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.011178,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Cromo #d3d9df"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.003",
+            "triangles": 192,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.021709,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #81909d"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Janela",
+            "triangles": 120,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.002621,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Cromo #d3d9df"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.004",
+            "triangles": 120,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.004696,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #81909d"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Janela.001",
+            "triangles": 48,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.0027,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Vidro da janela #1f6f6a"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.005",
+            "triangles": 48,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.004411,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #034a46"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Aleta",
+            "triangles": 84,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.093985,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Ogiva #d8452f"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.006",
+            "triangles": 84,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.12175,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #921f00"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Pé",
+            "triangles": 96,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.002512,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Cromo #d3d9df"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.007",
+            "triangles": 96,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.004166,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #81909d"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Antena",
+            "triangles": 56,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.00031,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Cromo #d3d9df"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.008",
+            "triangles": 56,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.00052,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #81909d"
+            ],
+            "warnings": []
+          }
+        ],
+        "materials": [],
+        "floating": [],
+        "totals": {
+          "meshes": 18,
+          "triangles": 1880,
+          "openMeshes": 6,
+          "meshesWithWarnings": 6,
+          "outlineHulls": 9,
+          "materialsWithWarnings": 0,
+          "floating": 0
+        },
+        "status": "WARN"
+      },
+      "renders": [
+        {
+          "file": "nave-foguete-atompunk az30.png",
+          "width": 800,
+          "height": 1000,
+          "mean": 0.723,
+          "stdDev": 0.068,
+          "black": 0,
+          "blown": 0,
+          "object": 0.2195,
+          "transparent": 0,
+          "box": [
+            252,
+            117,
+            705,
+            999
+          ],
+          "edges": [
+            "bottom"
+          ],
+          "status": "OK",
+          "fails": [],
+          "warnings": []
+        },
+        {
+          "file": "nave-foguete-atompunk az-35.png",
+          "width": 800,
+          "height": 1000,
+          "mean": 0.721,
+          "stdDev": 0.072,
+          "black": 0,
+          "blown": 0,
+          "object": 0.1963,
+          "transparent": 0,
+          "box": [
+            86,
+            117,
+            627,
+            928
+          ],
+          "edges": [],
+          "status": "OK",
+          "fails": [],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "name": "pessoa-f-astronauta",
+      "file": "pessoa-f-astronauta.glb",
+      "seconds": 49.5,
+      "audit": {
+        "file": "pessoa-f-astronauta.glb",
+        "meshes": [
+          {
+            "name": "Cabeça",
+            "triangles": 160,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.010561,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Pele #dca580"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno",
+            "triangles": 160,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.011946,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #956f55"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Pescoço",
+            "triangles": 24,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.000453,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Pele #dca580"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.001",
+            "triangles": 24,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.000617,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #956f55"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Nariz",
+            "triangles": 6,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 4e-06,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Pele #dca580"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Orelha",
+            "triangles": 32,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 2.2e-05,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Pele #dca580"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.002",
+            "triangles": 32,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -3.8e-05,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #956f55"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Olho",
+            "triangles": 224,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 1e-06,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Olho #f6f5f8"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Íris",
+            "triangles": 80,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 1e-06,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Íris #7b5cff"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Pupila",
+            "triangles": 64,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Pupila #14101a"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Brilho do olho",
+            "triangles": 48,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Brilho do olho #ffffff"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Cílios",
+            "triangles": 176,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Cílios #231c26"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Sobrancelha",
+            "triangles": 32,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Sobrancelha #332219"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Boca",
+            "triangles": 72,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Boca #c4505a"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Cabelo",
+            "triangles": 484,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.007482,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Cabelo #3d2a1f"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.003",
+            "triangles": 484,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.009095,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #27170e"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Capacete",
+            "triangles": 266,
+            "nonManifoldEdges": 14,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": false,
+            "volume": null,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Visor do capacete"
+            ],
+            "warnings": [
+              "open mesh (14 non-manifold edges)"
+            ]
+          },
+          {
+            "name": "Aro do capacete",
+            "triangles": 160,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.000411,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Aro do capacete #c0c7cf"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.004",
+            "triangles": 160,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.000776,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #79838e"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Lâmpada",
+            "triangles": 32,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 8e-06,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Lâmpada do capacete #fff3c4"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.005",
+            "triangles": 32,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -1.6e-05,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #cfb800"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Mão",
+            "triangles": 192,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.000389,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Luva #e9ecef"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.006",
+            "triangles": 192,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.000672,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #8c9dab"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Antebraço",
+            "triangles": 48,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.000871,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Traje espacial #f1f3f5"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.007",
+            "triangles": 48,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.001163,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #90a1b1"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Antebraço.001",
+            "triangles": 32,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.000107,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Faixa do traje #f26b1d"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.008",
+            "triangles": 32,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.000174,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #a24300"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Braço",
+            "triangles": 64,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.001619,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Traje espacial #f1f3f5"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.009",
+            "triangles": 64,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.002065,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #90a1b1"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Braço.001",
+            "triangles": 32,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 9.9e-05,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Faixa do traje #f26b1d"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.010",
+            "triangles": 32,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.000175,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #a24300"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Emblema",
+            "triangles": 12,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 1.1e-05,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Emblema #2f6fd8"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.011",
+            "triangles": 12,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -3.4e-05,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #004392"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Mão.001",
+            "triangles": 192,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.000389,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Luva #e9ecef"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.012",
+            "triangles": 192,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.000672,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #8c9dab"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Antebraço.002",
+            "triangles": 48,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.000871,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Traje espacial #f1f3f5"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.013",
+            "triangles": 48,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.001163,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #90a1b1"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Antebraço.003",
+            "triangles": 32,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.000107,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Faixa do traje #f26b1d"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.014",
+            "triangles": 32,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.000174,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #a24300"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Braço.002",
+            "triangles": 64,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.001619,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Traje espacial #f1f3f5"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.015",
+            "triangles": 64,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.002065,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #90a1b1"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Braço.003",
+            "triangles": 32,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 9.9e-05,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Faixa do traje #f26b1d"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.016",
+            "triangles": 32,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.000175,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #a24300"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Corpo",
+            "triangles": 112,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.015158,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Traje espacial #f1f3f5"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.017",
+            "triangles": 112,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.016928,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #90a1b1"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Painel",
+            "triangles": 48,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.000412,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Painel do traje #8e9aa6"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.018",
+            "triangles": 48,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.000602,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #596570"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Botão",
+            "triangles": 32,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 3e-06,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Botão 0 #d23c3c"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.019",
+            "triangles": 32,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -5e-06,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #8f0000"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Botão.001",
+            "triangles": 32,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 3e-06,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Botão 1 #f2c94c"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.020",
+            "triangles": 32,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -5e-06,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #a6860a"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Botão.002",
+            "triangles": 32,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 3e-06,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Botão 2 #3ef08a"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.021",
+            "triangles": 32,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -5e-06,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #00a356"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Mochila",
+            "triangles": 48,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.013245,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Mochila do traje #e3e7eb"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.022",
+            "triangles": 48,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.014993,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #8999a8"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Mochila.001",
+            "triangles": 48,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.000205,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Faixa do traje #f26b1d"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.023",
+            "triangles": 48,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.000368,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #a24300"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Mangueira",
+            "triangles": 72,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.000178,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Mangueira #8e9aa6"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.024",
+            "triangles": 72,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.000385,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #596570"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Gola do traje",
+            "triangles": 80,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.000622,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Gola do traje #f26b1d"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.025",
+            "triangles": 80,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.001072,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #a24300"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Pé",
+            "triangles": 112,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.002874,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Bota #dfe3e7"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.026",
+            "triangles": 112,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.003629,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #8896a3"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Sola",
+            "triangles": 36,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.000602,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Sola #2b2621"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.027",
+            "triangles": 36,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.0009,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #1a1511"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Canela",
+            "triangles": 48,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.003444,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Traje espacial #f1f3f5"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.028",
+            "triangles": 48,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.004177,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #90a1b1"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Coxa",
+            "triangles": 64,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.007915,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Traje espacial #f1f3f5"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.029",
+            "triangles": 64,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.009131,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #90a1b1"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Coxa.001",
+            "triangles": 32,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.00043,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Faixa do traje #f26b1d"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.030",
+            "triangles": 32,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.000607,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #a24300"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Pé.001",
+            "triangles": 112,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.002874,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Bota #dfe3e7"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.031",
+            "triangles": 112,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.003629,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #8896a3"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Sola.001",
+            "triangles": 36,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.000602,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Sola #2b2621"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.032",
+            "triangles": 36,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.0009,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #1a1511"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Canela.001",
+            "triangles": 48,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.003444,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Traje espacial #f1f3f5"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.033",
+            "triangles": 48,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.004177,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #90a1b1"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Coxa.002",
+            "triangles": 64,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.007915,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Traje espacial #f1f3f5"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.034",
+            "triangles": 64,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.009131,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #90a1b1"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Coxa.003",
+            "triangles": 32,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.00043,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Faixa do traje #f26b1d"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.035",
+            "triangles": 32,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.000607,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #a24300"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Corpo.001",
+            "triangles": 64,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.008745,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Traje espacial #f1f3f5"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.036",
+            "triangles": 64,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.00993,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #90a1b1"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Cintura",
+            "triangles": 64,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.000392,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Faixa do traje #f26b1d"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.037",
+            "triangles": 64,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.000784,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #a24300"
+            ],
+            "warnings": []
+          }
+        ],
+        "materials": [],
+        "floating": [],
+        "totals": {
+          "meshes": 85,
+          "triangles": 6680,
+          "openMeshes": 1,
+          "meshesWithWarnings": 1,
+          "outlineHulls": 38,
+          "materialsWithWarnings": 0,
+          "floating": 0
+        },
+        "status": "WARN"
+      },
+      "renders": [
+        {
+          "file": "pessoa-f-astronauta az30.png",
+          "width": 800,
+          "height": 1000,
+          "mean": 0.742,
+          "stdDev": 0.051,
+          "black": 0,
+          "blown": 0,
+          "object": 0.1281,
+          "transparent": 0,
+          "box": [
+            264,
+            98,
+            542,
+            999
+          ],
+          "edges": [
+            "bottom"
+          ],
+          "status": "OK",
+          "fails": [],
+          "warnings": []
+        },
+        {
+          "file": "pessoa-f-astronauta az-35.png",
+          "width": 800,
+          "height": 1000,
+          "mean": 0.74,
+          "stdDev": 0.049,
+          "black": 0,
+          "blown": 0,
+          "object": 0.1193,
+          "transparent": 0,
+          "box": [
+            269,
+            98,
+            532,
+            907
+          ],
+          "edges": [],
+          "status": "OK",
+          "fails": [],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "name": "tec-console-futurista",
+      "file": "tec-console-futurista.glb",
+      "seconds": 48.6,
+      "audit": {
+        "file": "tec-console-futurista.glb",
+        "meshes": [
+          {
+            "name": "Corpo",
+            "triangles": 16,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.9968,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Corpo do console #eef2f5"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno",
+            "triangles": 16,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -1.019133,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #86a4b6"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Tampo",
+            "triangles": 48,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.008793,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Tampo do console #1f2933"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.001",
+            "triangles": 48,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.013865,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #0f1720"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Tela",
+            "triangles": 36,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.005791,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Tela do console #2ad4ff"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Botões",
+            "triangles": 64,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 6.8e-05,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Botão 0 #ff3ea5"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.002",
+            "triangles": 64,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.000123,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #ad006a"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Botões.001",
+            "triangles": 64,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 6.8e-05,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Botão 1 #2ad4ff"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.003",
+            "triangles": 64,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.000123,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #008dab"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Botões.002",
+            "triangles": 64,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 6.8e-05,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Botão 2 #ffb020"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.004",
+            "triangles": 64,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.000123,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #ab7300"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Botões.003",
+            "triangles": 64,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 6.8e-05,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Botão 3 #3ef08a"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.005",
+            "triangles": 64,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.000123,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #00a356"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Alavancas",
+            "triangles": 60,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 4.3e-05,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Aro #8e9aa6"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.006",
+            "triangles": 60,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.000102,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #596570"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Alavancas.001",
+            "triangles": 36,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 2.4e-05,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Pomo #ff3ea5"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.007",
+            "triangles": 36,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -4.3e-05,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #ad006a"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Alavancas.002",
+            "triangles": 36,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 2.4e-05,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Pomo #2ad4ff"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.008",
+            "triangles": 36,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -4.3e-05,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #008dab"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Alavancas.003",
+            "triangles": 36,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 2.4e-05,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Pomo #ffb020"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.009",
+            "triangles": 36,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -4.3e-05,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #ab7300"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Suporte",
+            "triangles": 24,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.000421,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Aro #8e9aa6"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.010",
+            "triangles": 24,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.000585,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #596570"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Monitor",
+            "triangles": 48,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.023863,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Tampo do console #1f2933"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.011",
+            "triangles": 48,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.028666,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #0f1720"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Rodapé",
+            "triangles": 48,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": 0.067818,
+            "negativeScale": false,
+            "outlineHull": false,
+            "materials": [
+              "Aro #8e9aa6"
+            ],
+            "warnings": []
+          },
+          {
+            "name": "Contorno.012",
+            "triangles": 48,
+            "nonManifoldEdges": 0,
+            "looseVertices": 0,
+            "degenerateFaces": 0,
+            "closed": true,
+            "volume": -0.081037,
+            "negativeScale": false,
+            "outlineHull": true,
+            "materials": [
+              "Contorno #596570"
+            ],
+            "warnings": []
+          }
+        ],
+        "materials": [],
+        "floating": [],
+        "totals": {
+          "meshes": 27,
+          "triangles": 1252,
+          "openMeshes": 0,
+          "meshesWithWarnings": 0,
+          "outlineHulls": 13,
+          "materialsWithWarnings": 0,
+          "floating": 0
+        },
+        "status": "OK"
+      },
+      "renders": [
+        {
+          "file": "tec-console-futurista az30.png",
+          "width": 800,
+          "height": 1000,
+          "mean": 0.739,
+          "stdDev": 0.108,
+          "black": 0,
+          "blown": 0,
+          "object": 0.3653,
+          "transparent": 0,
+          "box": [
+            98,
+            205,
+            713,
+            983
+          ],
+          "edges": [],
+          "status": "OK",
+          "fails": [],
+          "warnings": []
+        },
+        {
+          "file": "tec-console-futurista az-35.png",
+          "width": 800,
+          "height": 1000,
+          "mean": 0.749,
+          "stdDev": 0.09,
+          "black": 0,
+          "blown": 0,
+          "object": 0.3495,
+          "transparent": 0,
+          "box": [
+            87,
+            204,
+            689,
+            875
+          ],
+          "edges": [],
+          "status": "OK",
+          "fails": [],
+          "warnings": []
+        }
+      ]
+    }
+  ]
+}
