@@ -47,7 +47,7 @@
     "fixtures": "node bin/glbqa.mjs doctor && blender -b --factory-startup --python-exit-code 1 -P blender/make_fixtures.py -- --output test/fixtures"
   },
   "dependencies": {
-    "puppeteer-core": "^26.0.0"
+    "puppeteer-core": "^26.3.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
